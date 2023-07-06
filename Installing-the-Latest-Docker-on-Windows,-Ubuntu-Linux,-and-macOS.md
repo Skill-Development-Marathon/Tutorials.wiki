@@ -1,5 +1,3 @@
-# Installing the Latest Docker on Windows, Ubuntu Linux, and macOS
-
 Welcome, Skill Development Marathon runners! In this comprehensive guide, we will walk you through the step-by-step process of installing the latest version of Docker on three popular operating systems: Windows, Ubuntu Linux, and macOS. Docker is an incredible tool that allows you to create, manage, and deploy applications using containers. By learning how to install Docker, you are taking a big step towards enhancing your skills in application development and deployment.
 
 ## Table of Contents
